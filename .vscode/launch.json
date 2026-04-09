@@ -1,0 +1,13 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "C/C++ Runner: Debug Session",
+      "type": "lldb",
+      "request": "launch",
+      "args": [],
+      "cwd": "/Users/jaithakkar/clock-project/backend",
+      "program": "/Users/jaithakkar/clock-project/backend/build/Debug/outDebug"
+    }
+  ]
+}
